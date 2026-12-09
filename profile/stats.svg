@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Alexandros Liapatis' GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 21, Total Commits  : 1019, Total PRs: 52, Total PRs Merged: 47, Merged PRs Percentage: 90.38, Total PRs Reviewed: 0, Total Issues: 54, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 2</desc>
+        <desc id="descId">Total Stars Earned: 21, Total Commits  : 1019, Total PRs: 52, Total PRs Merged: 47, Merged PRs Percentage: 90.38, Total PRs Reviewed: 0, Total Issues: 55, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 145.82743466026446;
+        stroke-dashoffset: 145.69928643797041;
       }
     }
   
@@ -241,7 +241,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >54</text>
+      >55</text>
     </g>
   </g><g transform="translate(0, 175)">
     <g class="stagger" style="animation-delay: 1500ms" transform="translate(25, 0)">
@@ -286,7 +286,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >2</text>
+      >3</text>
     </g>
   </g>
     </svg>
